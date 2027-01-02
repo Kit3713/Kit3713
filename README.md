@@ -4,6 +4,6 @@ I build [AgentMeter](https://github.com/Kit3713/AgentMeter), a free, open-source
 
 I wanted to know which agent started the build that filled my disk. AgentMeter follows work into compilers and other child processes, and shows token usage, plan limits and system load alongside it.
 
-[![AgentMeter desktop demo with token traffic, CPU and memory for Claude Code, Codex and Antigravity](https://raw.githubusercontent.com/Kit3713/AgentMeter/v0.9.3/docs/images/agentmeter.png)](https://github.com/Kit3713/AgentMeter)
+[![AgentMeter menu and panel with sample quota forecasts for Codex, Claude Code and Antigravity](https://raw.githubusercontent.com/Kit3713/AgentMeter/main/website/static/widgets/share.png)](https://kit3713.github.io/AgentMeter/widgets/)
 
-[Try the demo](https://kit3713.github.io/AgentMeter/) · [Download AgentMeter](https://github.com/Kit3713/AgentMeter/releases/latest) · [How we measure](https://github.com/Kit3713/AgentMeter/blob/v0.9.3/docs/measurement-audit.md) · [Share a use case](https://github.com/Kit3713/AgentMeter/discussions)
+[Try the widgets](https://kit3713.github.io/AgentMeter/widgets/) · [Download AgentMeter](https://github.com/Kit3713/AgentMeter/releases/latest) · [How we measure](https://kit3713.github.io/AgentMeter/measurements/) · [Share a use case](https://github.com/Kit3713/AgentMeter/discussions)
